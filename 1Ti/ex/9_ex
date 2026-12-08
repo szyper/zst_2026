@@ -1,0 +1,6 @@
+1. Utwórz folder o nazwie galeria.
+2. Utwórz w nim plik index.html.
+3. Utwórz podfolder img.
+4. Umieść w nim trzy dowolne zdjęcia.
+5. Wyświetl wszystkie trzy obrazy na stronie za pomocą znacznika <img>.
+6. Każdemu obrazowi dodaj atrybut alt.

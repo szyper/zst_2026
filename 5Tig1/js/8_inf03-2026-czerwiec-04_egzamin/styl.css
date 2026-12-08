@@ -1,0 +1,88 @@
+
+* {
+    font-family: "Bookman Old Style";
+    box-sizing: border-box;
+}
+
+body {
+    background-color: AliceBlue;
+}
+
+header, footer {
+    background-color: SkyBlue;
+    text-align: center;
+    padding: 1px;
+    border-radius: 15px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+nav {
+    width: 90%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+section {
+    width: 45%;
+    height: 640px;
+}
+
+aside {
+    width: 10%;
+    height: 700px;
+    overflow: hidden;
+}
+
+aside img {
+    width: 100%;
+}
+
+.zmiana {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.zmiana img {
+    width: 75%;
+    height: 250px;
+    object-fit: cover;
+}
+
+span {
+    font-size: 200%;
+    cursor: pointer;
+}
+
+button {
+    background-color: SkyBlue;
+    width: 45%;
+    border-radius: 15px;
+    padding: 15px 40px;
+    margin: 3px 2%;
+}
+
+#uczestnik {
+    background-color: DodgerBlue;
+}
+
+input, select {
+    margin: 3px;
+}
+
+section img {
+    max-width: 100%;
+}
+
+h4 {
+    text-align: center;
+}
+
+footer {
+    margin-top: 10px;
+}

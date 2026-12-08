@@ -1,0 +1,16 @@
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\bin\Debug\net10.0\12_1_wlasciwosci_walidacja.exe
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\bin\Debug\net10.0\12_1_wlasciwosci_walidacja.deps.json
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\bin\Debug\net10.0\12_1_wlasciwosci_walidacja.runtimeconfig.json
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\bin\Debug\net10.0\12_1_wlasciwosci_walidacja.dll
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\bin\Debug\net10.0\12_1_wlasciwosci_walidacja.pdb
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.AssemblyInfoInputs.cache
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.AssemblyInfo.cs
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.sourcelink.json
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.dll
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\refint\12_1_wlasciwosci_walidacja.dll
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.pdb
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wlasciwosci_walidacja.genruntimeconfig.cache
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\ref\12_1_wlasciwosci_walidacja.dll
+C:\xampp\htdocs\git\zst_2026\2Tp\12_wlasciwosci\12_1_wlasciwosci_walidacja\obj\Debug\net10.0\12_1_wla.E3C6A68C.Up2Date

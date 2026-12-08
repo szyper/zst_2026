@@ -1,0 +1,7 @@
+zapytanie 1: SELECT `imie`,`nazwisko` FROM `rezerwacje` WHERE `wyzywienie`=3;
+
+zapytanie 2: SELECT COUNT(*) `rezerwacje` FROM rezerwacje WHERE id=2 AND wylot = 'Warszawa';
+
+zapytanie 3: SELECT wycieczki.miejsce, rezerwacje.imie, rezerwacje.nazwisko FROM wycieczki INNER JOIN rezerwacje ON wycieczki.id=rezerwacje.Wycieczki_id;
+
+zapytanie 4: SELECT wycieczki.miejsce, SUM(rezerwacje.osob) FROM wycieczki INNER JOIN rezerwacje ON wycieczki.id=rezerwacje.Wycieczki_id GROUP BY 			    wycieczki.miejsce;
