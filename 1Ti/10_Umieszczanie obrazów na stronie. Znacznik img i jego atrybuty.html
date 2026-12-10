@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria zdjęć</title>
+</head>
+<body>
+    <h2>Zdjęcia zwierząt i krajobrazów</h2>
+    <ul>
+        <li>
+            <h3>Pies</h3>
+            <img src="zdjecia/pies.jpg" alt="Pies na łące" width="300">
+        </li>
+
+        <li>
+            <h3>Kot</h3>
+            <img src="zdjecia/kot.jpg" alt="Kot na trawie" width="300">
+        </li>
+
+        <li>
+            <h3>Góry</h3>
+            <img src="zdjecia/gory.jpg" alt="Krajobraz górski" width="300">
+        </li>
+
+        <li>
+            <h3>Samochód</h3>
+            <img src="zdjecia/samochod.jpg" alt="Czerwony samochód" width="300">
+        </li>
+    </ul>
+
+<!-- Obraz w tym samym katalogu co plik HTML -->
+<img src="pies.jpg" alt="Kot">
+
+<!-- Obraz w podkatalogu zdjecia -->
+<img src="zdjecia/kot.jpg" alt="Kot">
+
+<!-- Obraz w katalogu nadrzędnym -->
+<img src="../gory.jpg" alt="Kot">
+
+<!-- Obraz z Internetu -->
+<img src="https://example.com/kot.jpg" alt="Kot">
+</body>
+</html>
