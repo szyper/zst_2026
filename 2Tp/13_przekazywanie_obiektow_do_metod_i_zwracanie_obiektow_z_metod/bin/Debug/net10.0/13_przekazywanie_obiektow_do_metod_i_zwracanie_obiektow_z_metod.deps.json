@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod/1.0.0": {
+        "runtime": {
+          "13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
