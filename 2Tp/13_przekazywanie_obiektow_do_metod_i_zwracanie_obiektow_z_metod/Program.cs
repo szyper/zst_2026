@@ -55,7 +55,25 @@ namespace _13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod
             Console.WriteLine($"Paliwo: {spaceship.Fuel}" );
 
             // Tworzenie misji
-            Mission mission = 
+            Mission mission = CreateMission(astronaut, spaceship);
+
+            ShowMission(mission);
+        }
+
+        private static void ShowMission(Mission mission)
+        {
+            throw new NotImplementedException();
+        }
+
+        /// <summary>
+        /// Tworzy nową misję kosmiczną na podstawie astronauty i statku
+        /// </summary>
+        /// <param name="astronaut">Astronauta przydzielony do misji</param>
+        /// <param name="spaceship">Statek kosmiczny przydzielony do misji</param>
+        /// <returns>Nowy obiekt klasy Mission</returns>
+        private static Mission CreateMission(Astronaut astronaut, Spaceship spaceship)
+        {
+            // dokończyć
         }
 
         /// <summary>

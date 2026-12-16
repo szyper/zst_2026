@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\xampp\\htdocs\\git\\zst_2026\\2Tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\astronaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\astronaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\mission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\mission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\mission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\mission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADE8AFC5-FF98-43F3-AFA0-4977C4B6290A}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|c:\\xampp\\htdocs\\git\\zst_2026\\2tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\models\\astronaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4115843D-5F26-BD69-59FE-E2A421A94953}|13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod.csproj|solutionrelative:models\\astronaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +30,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Mission.cs",
               "DocumentMoniker": "C:\\xampp\\htdocs\\git\\zst_2026\\2Tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\Models\\Mission.cs",
               "RelativeDocumentMoniker": "Models\\Mission.cs",
@@ -38,12 +38,11 @@
               "RelativeToolTip": "Models\\Mission.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T07:48:34.277Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T07:48:34.277Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Spaceship.cs",
               "DocumentMoniker": "C:\\xampp\\htdocs\\git\\zst_2026\\2Tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\Models\\Spaceship.cs",
               "RelativeDocumentMoniker": "Models\\Spaceship.cs",
@@ -51,12 +50,11 @@
               "RelativeToolTip": "Models\\Spaceship.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T07:48:13.486Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T07:48:13.486Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Astronaut.cs",
               "DocumentMoniker": "C:\\xampp\\htdocs\\git\\zst_2026\\2Tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\Models\\Astronaut.cs",
               "RelativeDocumentMoniker": "Models\\Astronaut.cs",
@@ -64,8 +62,7 @@
               "RelativeToolTip": "Models\\Astronaut.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T07:47:06.5Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T07:47:06.5Z"
             },
             {
               "$type": "Document",
@@ -75,7 +72,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\xampp\\htdocs\\git\\zst_2026\\2Tp\\13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAtwDkAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAswEsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T07:38:04.214Z",
               "EditorCaption": ""

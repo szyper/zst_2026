@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6403596aa78c468dcbf0cb69b195b99dd6112688")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3aa3d6d6218f3e52e9250dac7c1ff730e7697e60")]
 [assembly: System.Reflection.AssemblyProductAttribute("13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("13_przekazywanie_obiektow_do_metod_i_zwracanie_obiektow_z_metod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
