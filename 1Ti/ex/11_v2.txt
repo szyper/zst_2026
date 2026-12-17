@@ -1,0 +1,34 @@
+1. Utwórz nagłówek h1 o treści „Cuda natury”.
+2. Dodaj krótki wstęp opisujący galerię w znaczniku p.
+3. Przygotuj 5 elementów figure.
+4. Każdy element figure musi zawierać:
+   - obraz img,
+   - odpowiedni atrybut alt,
+   - podpis figcaption.
+5. Podpis każdego zdjęcia musi zawierać:
+   - numer fotografii,
+   - tytuł,
+   - krótki opis (minimum 2 zdania).
+6. Wykorzystaj co najmniej 3 różne katalogi ze zdjęciami, stosując ścieżki względne.
+7. Dla jednego zdjęcia zastosuj obraz jako odnośnik – kliknięcie zdjęcia powinno otworzyć inną stronę internetową.
+8. Dla jednego zdjęcia umieść figcaption przed znacznikiem img, a dla pozostałych po nim.
+9. Dodaj nagłówek h2 „Najbardziej niezwykłe miejsca” przed wybranymi fotografiami.
+10. Na końcu strony dodaj odnośnik „Powrót na początek strony”.
+
+
+Proponowana organizacja plików
+cuda_natury/
+│
+├── index.html
+│
+├── obrazy/
+│   ├── gory/
+│   │   ├── everest.jpg
+│   │   └── alpy.jpg
+│   │
+│   ├── woda/
+│   │   ├── wodospad.jpg
+│   │   └── jezioro.jpg
+│   │
+│   └── inne/
+│       └── zorza.jpg

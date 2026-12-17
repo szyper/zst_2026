@@ -1,0 +1,6 @@
+1. Dodaj nagłówek h1 o treści „Moja galeria”.
+2. Umieść trzy obrazy za pomocą znacznika img.
+3. Każdy obraz umieść wewnątrz osobnego znacznika figure.
+4. Każdy obraz powinien mieć odpowiedni atrybut alt.
+5. Pod każdym obrazem dodaj podpis za pomocą figcaption.
+6. Użyj szerokości obrazów 300.

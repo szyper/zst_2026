@@ -1,0 +1,16 @@
+1. Utwórz metodę statyczną CalculateGrades.
+2. Metoda ma przyjmować trzy argumenty typu double: grade1, grade2, grade3.
+3. Zastosuj nazwaną krotkę (Tuple / ValueTuple) jako typ zwracany metody.
+4. Metoda ma obliczać średnią arytmetyczną trzech ocen.
+5. Najwyższą ocenę wyznacz za pomocą metody Math.Max().
+6. Zwróć obie wartości w jednej krotce:
+   - average – średnia ocen,
+   - highest – najwyższa ocena.
+7. W metodzie Main() wywołaj metodę CalculateGrades(), przekazując przykładowe oceny: 4, 5, 3.
+8. Odbierz zwrócone wartości za pomocą zmiennej var.
+9. Wyświetl średnią ocen oraz najwyższą ocenę, wykorzystując nazwy elementów krotki.
+10. Średnią wyświetl z dokładnością do dwóch miejsc po przecinku.
+
+Wynik:
+Średnia ocen: 4,00
+Najwyższa ocena: 5
